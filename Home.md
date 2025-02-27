@@ -1,6 +1,6 @@
 * ✅ [Day 1: Project setup, GraphQL server with Actix-Web, basic queries](https://netsoftaz.atlassian.net/wiki/x/AQDfJQ)
 * ✅ [Day 2: Query arguments and input types](https://netsoftaz.atlassian.net/wiki/x/FgDrJQ)
-* ✅ Day 3: Mutations (create/update/delete operations)
+* ✅ [Day 3: Mutations (create/update/delete operations)](https://netsoftaz.atlassian.net/wiki/x/NYDvJQ)
 * ✅ Day 4: PostgreSQL integration with SQLx
 * ✅ Day 5: Connecting GraphQL with a database (CRUD with SQLx)
 * ✅ Day 6: Structuring GraphQL schemas and modularizing the code
